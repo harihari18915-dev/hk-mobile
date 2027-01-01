@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080b12">
+  <title>HARIKRISHNA MOBILE SHOP — Find Your Next Phone</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">NEW YEAR DROP · Discover your next upgrade <span>✦</span> Free delivery on orders above ₹10,000</div>
+  <header class="header">
+    <a class="logo brand-3d" href="#"><span class="logo-mark">H</span><span class="brand-name">HARIKRISHNA <b>MOBILE SHOP</b></span></a>
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a><a href="#shop">Shop</a><a href="#brands">Brands</a><a href="#deals">Hot deals</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn search-toggle" aria-label="Search" id="searchToggle">⌕</button>
+      <button class="cart-btn" id="openCart">Cart <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> THE 2027 COLLECTION</div>
+        <h1>Upgrade your<br><em>everyday.</em></h1>
+        <p>Big performance. Beautiful design. Your next favourite phone is just a click away.</p>
+        <div class="hero-actions"><a class="btn btn-primary" href="#shop">Explore phones <span>↗</span></a><a class="text-link" href="#deals">View latest deals <span>→</span></a></div>
+        <div class="hero-stats"><div><strong>50+</strong><small>Latest models</small></div><div><strong>10+</strong><small>Top brands</small></div><div><strong>100%</strong><small>Genuine products</small></div></div>
+      </div>
+      <div class="hero-art">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-glow"></div>
+        <div class="hero-phone">
+          <div class="phone-camera"><i></i><i></i><i></i></div>
+          <div class="phone-screen"><span class="screen-time">09:41</span><div class="screen-sun"></div><span class="screen-caption">MAKE<br>IT YOURS.</span></div>
+        </div>
+        <div class="float-tag tag-top">NEW ARRIVAL <b>✦</b></div>
+        <div class="float-tag tag-bottom"><span>✦</span> Built for your next move</div>
+        <div class="hero-number">01 / 07</div>
+      </div>
+    </section>
+
+    <section class="brand-strip" id="brands"><span>SHOP BY BRAND</span><div>APPLE</div><div>SAMSUNG</div><div>ONEPLUS</div><div>vivo</div><div>OPPO</div><div> Xiaomi</div></section>
+
+    <section class="shop-section section-wrap" id="shop">
+      <div class="section-heading"><div><div class="eyebrow">TRENDING NOW · 2027 PICKS</div><h2>Find your <em>match.</em></h2></div><p>Most-loved phones, trending right now across every power level.</p></div>
+      <div class="shop-toolbar"><div class="filters" id="filters"><button class="filter active" data-filter="All">All phones</button><button class="filter" data-filter="Apple">Apple</button><button class="filter" data-filter="Samsung">Samsung</button><button class="filter" data-filter="OnePlus">OnePlus</button><button class="filter" data-filter="vivo">vivo</button></div><label class="sort-label">Sort by <select id="sortSelect"><option value="featured">Featured</option><option value="low">Price: low to high</option><option value="high">Price: high to low</option></select></label></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="promo section-wrap" id="deals">
+      <div class="promo-copy"><div class="eyebrow">THE SMARTER UPGRADE</div><h2>More phone.<br><em>Less spend.</em></h2><p>Find a deal that feels like a win. Explore our featured picks and make your upgrade count.</p><a class="btn btn-light" href="#shop">Shop the collection ↗</a></div>
+      <div class="promo-visual"><div class="promo-disc"></div><div class="promo-phone"></div><div class="promo-sticker">GOOD<br>DEAL<br><b>✦</b></div></div>
+    </section>
+
+    <section class="perks section-wrap"><div class="perk"><span>↗</span><div><b>Fast delivery</b><small>Quick and careful shipping</small></div></div><div class="perk"><span>◇</span><div><b>100% genuine</b><small>Original products, always</small></div></div><div class="perk"><span>◎</span><div><b>Easy support</b><small>We're here to help</small></div></div><div class="perk"><span>↻</span><div><b>Easy returns</b><small>Shop with confidence</small></div></div></section>
+  </main>
+
+  <section class="details-page" id="detailsPage" aria-hidden="true">
+    <button class="details-back" id="detailsBack" type="button" aria-label="Back to home">← <span>Back</span></button>
+    <div class="details-layout">
+      <div class="details-art">
+        <div class="details-tag" id="detailsTag"></div>
+        <div class="details-image-stage" id="detailsImageStage">
+          <div class="details-image-glow"></div>
+          <img id="detailsImage" src="" alt="">
+        </div>
+      </div>
+      <div class="details-copy">
+        <div class="eyebrow" id="detailsBrand"></div>
+        <h1 id="detailsName"></h1>
+        <p id="detailsSpec"></p>
+        <div class="details-price"><strong id="detailsPrice"></strong><span id="detailsOld"></span></div>
+        <div class="details-features">
+          <div><span>✓</span><b>100% genuine</b></div>
+          <div><span>↗</span><b>Free delivery</b></div>
+          <div><span>◎</span><b>Easy support</b></div>
+        </div>
+        <button class="btn btn-primary details-add" id="detailsAdd" type="button">Add to cart <span>↗</span></button>
+      </div>
+    </div>
+  </section>
+
+  <footer><a class="logo brand-3d" href="#"><span class="logo-mark">H</span><span class="brand-name">HARIKRISHNA <b>MOBILE SHOP</b></span></a><p>Find your next favourite.</p><span>© 2027 HARIKRISHNA MOBILE SHOP.</span></footer>
+
+  <div class="search-panel" id="searchPanel"><input id="searchInput" type="search" placeholder="Search your next phone..."><button id="closeSearch">✕</button></div>
+  <div class="product-modal" id="productModal" aria-hidden="true">
+    <div class="product-modal-card" role="dialog" aria-modal="true" aria-labelledby="productModalName">
+      <button type="button" class="close-btn product-modal-close" id="closeProductModal" aria-label="Close details">✕</button>
+      <div class="product-modal-image"><img id="productModalImage" src="" alt=""></div>
+      <div class="product-modal-info">
+        <div class="eyebrow" id="productModalBrand"></div>
+        <h3 id="productModalName"></h3>
+        <p id="productModalSpec"></p>
+        <div class="product-modal-price"><strong id="productModalPrice"></strong><span id="productModalOld"></span></div>
+        <ul class="product-modal-features">
+          <li>100% genuine product</li>
+          <li>Free delivery</li>
+          <li>Easy return support</li>
+        </ul>
+        <button type="button" class="btn btn-primary" id="productModalAdd">Add to cart ↗</button>
+      </div>
+    </div>
+  </div>
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer"><div class="drawer-head"><div><div class="eyebrow">YOUR PICKS</div><h3>Your cart <span id="drawerCount">(0)</span></h3></div><button class="close-btn" id="closeCart">✕</button></div><div class="cart-items" id="cartItems"><div class="empty-cart">Your cart is waiting for something good. ✦</div></div><div class="cart-foot"><div class="subtotal"><span>Subtotal</span><strong id="subtotal">₹0</strong></div><button class="btn btn-primary checkout-btn" id="checkoutBtn">Continue to checkout ↗</button><small>Demo website — checkout is not connected.</small></div></aside>
+  <div class="toast" id="toast"></div>
+  <div class="order-modal" id="orderModal" aria-hidden="true">
+    <form class="order-form" id="orderForm">
+      <div class="order-head"><div><div class="eyebrow">ORDER DETAILS</div><h3>Checkout</h3></div><button type="button" class="close-btn" id="closeOrder" aria-label="Close checkout">✕</button></div>
+      <label>Full name<input name="name" required autocomplete="name" placeholder="Your name"></label>
+      <label>Phone number<input name="phone" required autocomplete="tel" pattern="[0-9+ -]{10,15}" placeholder="+91 98765 43210"></label>
+      <label>Delivery address<textarea name="address" required rows="3" placeholder="House, area, city, pincode"></textarea></label>
+      <label>Payment method<select name="payment" required><option value="Cash on Delivery">Cash on Delivery</option><option value="UPI">UPI</option></select></label>
+      <div class="order-total"><span>Order total</span><strong id="orderTotal">₹0</strong></div>
+      <button class="btn btn-primary checkout-btn" type="submit">Place order ↗</button>
+    </form>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
